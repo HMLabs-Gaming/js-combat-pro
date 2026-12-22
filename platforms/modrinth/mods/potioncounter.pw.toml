@@ -1,13 +1,13 @@
 name = "PotionCounter"
-filename = "potioncounter-fabric-1.12.1+mc26.3.jar"
+filename = "potioncounter-fabric-1.13.0+mc26.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/JzdjByS4/versions/B5uLF3Km/potioncounter-fabric-1.12.1%2Bmc26.3.jar"
+url = "https://cdn.modrinth.com/data/JzdjByS4/versions/kVzwJsBr/potioncounter-fabric-1.13.0%2Bmc26.4.jar"
 hash-format = "sha512"
-hash = "1a239e3af40a322e0b989029a9effccd4cc0e74b0ee2924ca33c256d10e0120b617b12577838e0565c7bc72a70d930a0fa44fd36b4b27fb84e3d334f5c976356"
+hash = "12ff569599c401315b8a2dca5791491e4186efa2ca025bcc604a7bfef450b10138b2f0fd4326714eaef06b004cdfcd5ba85e921327113eb7a01888520683114e"
 
 [update]
 [update.modrinth]
 mod-id = "JzdjByS4"
-version = "B5uLF3Km"
+version = "kVzwJsBr"

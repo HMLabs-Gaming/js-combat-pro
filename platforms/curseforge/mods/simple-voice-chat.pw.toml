@@ -1,13 +1,13 @@
 name = "Simple Voice Chat"
-filename = "voicechat-fabric-2.6.24+26.3.jar"
+filename = "voicechat-fabric-2.6.28-26.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "2ac4bb844e3b23b6e0a729edcf521ba1198ec5d2"
+hash = "c69c5674df876c6c91191f3f0e1f9715fdde0761"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8928706
+file-id = 10251839
 project-id = 416089

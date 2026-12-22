@@ -1,13 +1,13 @@
 name = "Shulker Box Tooltip [Fabric/Forge/NeoForge]"
-filename = "shulkerboxtooltip-fabric-5.4.2+26.3.jar"
+filename = "shulkerboxtooltip-fabric-5.4.4-26.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "2280c8ca8d77b4dcd5617daab3428b8115bef8d6"
+hash = "8222b4d1284fc0c381040991a6715fb70b8d6f34"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8897805
+file-id = 10225647
 project-id = 315811

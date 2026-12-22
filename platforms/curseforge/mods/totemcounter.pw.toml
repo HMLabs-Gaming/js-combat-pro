@@ -1,13 +1,13 @@
 name = "TotemCounter"
-filename = "totemcounter-fabric-1.14.0+mc26.3.jar"
+filename = "totemcounter-fabric-1.15.0+mc26.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/T9R7YTnA/versions/5ntZQO4t/totemcounter-fabric-1.14.0%2Bmc26.3.jar"
+url = "https://cdn.modrinth.com/data/T9R7YTnA/versions/euyzCT8P/totemcounter-fabric-1.15.0%2Bmc26.4.jar"
 hash-format = "sha512"
-hash = "8631db2dcfc2894d088b096f3544b11ab04510438b85ac082253e800d5a4ff6334a535bc46549122f3b82cf5454dc9806c6b98fabddafb4aca8fb9abe909f430"
+hash = "2230b167d069ebcb1e31839cf0da6cd0ddd4390376fe9383cb470c5064acf3f9089d6e1bc8765f8544c1a8b3b7c66d3e298f11f4700a4c42339ad29978669e0c"
 
 [update]
 [update.modrinth]
 mod-id = "T9R7YTnA"
-version = "5ntZQO4t"
+version = "euyzCT8P"

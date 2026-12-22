@@ -1,16 +1,16 @@
 name = "JS Combat Pro"
 author = "henrymmey"
-version = "26.3-1.2.0"
+version = "26.4-1.0.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "5b3ecc9cf5de8baca212cc589ea6d68513dc3028193ed404171be8883ecb5c29"
+hash = "48c3b97bc940e1731b83c6c89566f81070b3c300c0f7d398f9b6a13456089496"
 
 [versions]
-fabric = "0.19.5"
-minecraft = "26.3"
+fabric = "0.20.1"
+minecraft = "26.4"
 
 [options]
-acceptable-game-versions = ["26.3"]
+acceptable-game-versions = ["26.4"]

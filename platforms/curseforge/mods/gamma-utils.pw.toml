@@ -1,13 +1,13 @@
 name = "Gamma Utils (Fullbright)"
-filename = "Gamma-Utils-Fabric-3.2.2+mc26.3.jar"
+filename = "Gamma-Utils-Fabric-3.2.3-mc26.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "98c1ca5bfd1ec3b2ab992323bd3f8fd957b4066d"
+hash = "991f7d960fad6987e146c95f53dcfaeaa9a9f397"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9179954
+file-id = 10143283
 project-id = 492295

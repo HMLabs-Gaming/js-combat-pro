@@ -1,13 +1,13 @@
 name = "AppleSkin"
-filename = "appleskin-fabric-mc26.3-3.0.10.jar"
+filename = "appleskin-fabric-mc26.4-3.0.10.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3d19e40c5f97186857db98e622c01c2cd0030497"
+hash = "0f3e7702a2300d5e1a62b1d7af318fe6f3c32a06"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8907912
+file-id = 10397099
 project-id = 248787

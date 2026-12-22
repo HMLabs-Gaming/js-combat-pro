@@ -19,6 +19,8 @@ The pack is designed to comply with the regulations of most major PvP networks. 
 
 ## Platform parity exceptions
 
+No Chat Reports is only available in the Modrinth package and is not included in the CurseForge package.
+
 The CI platform-parity check compares the projects in the Modrinth and CurseForge packs. When a project has a different display name on each platform, add an explicit entry to `platform-parity-exceptions.json` under `nameMappings`. For an intentional platform-exclusive project, add its platform and name under `platformOnly`.
 
 The file is optional. Without it, the check uses only its built-in name normalizations and reports every other difference. Exceptions are limited to the exact names and platforms listed in the file; they do not disable the parity check.

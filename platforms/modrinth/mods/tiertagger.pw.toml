@@ -1,13 +1,13 @@
 name = "Tier Tagger"
-filename = "tiertagger-fabric-2.7.0+mc26.3.jar"
+filename = "tiertagger-fabric-2.8.0+mc26.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/dpkYdLu5/versions/JehmZMWh/tiertagger-fabric-2.7.0%2Bmc26.3.jar"
+url = "https://cdn.modrinth.com/data/dpkYdLu5/versions/C2VhfOLa/tiertagger-fabric-2.8.0%2Bmc26.4.jar"
 hash-format = "sha512"
-hash = "68ec69cc3455d8165d3da12e8a90b1e4148d5849f94423d472c89c088d948442adb9aabd3e8b8d5c02da21380955cd3a7bed94d23afd37d657a49adbcc701def"
+hash = "41e452c0586104e64cc5ebd81163b625d7c0d8030348e77b7db9d791435cfcf9a3f0031ffda9f14f164a19bcb64c021901bf954df354c9f4d53dfeeecc674514"
 
 [update]
 [update.modrinth]
 mod-id = "dpkYdLu5"
-version = "JehmZMWh"
+version = "C2VhfOLa"

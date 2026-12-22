@@ -1,13 +1,13 @@
 name = "Dynamic Crosshair"
-filename = "dynamiccrosshair-9.15+26.3-fabric.jar"
+filename = "dynamiccrosshair-9.16-26.4-fabric.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "2b9c176a7be505007560f1efe4d5f28aa1f79588"
+hash = "65886ef9f9fd8c15a01dab7f628860519053a02c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8897407
+file-id = 10387878
 project-id = 623800
