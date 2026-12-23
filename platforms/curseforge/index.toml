@@ -58,7 +58,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "661c6392bc62ac72cbaf31a1789a4229ca2a478ae68329b2a9411af4d9106e26"
+hash = "eea4a4c4e31f60f0224a30e6c4c9cf3c17c87ada533e45abc5da347d9746ebfa"
 metafile = true
 
 [[files]]
@@ -93,7 +93,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "cc29a1d34f2d1bbd5e46b95e2f77e63e3c744dc92f1d8efafe6adef80d179a95"
+hash = "1f459439d1544fc0936cbd2bb9ad3d516a4060a66b137d279f459258334226dc"
 metafile = true
 
 [[files]]
@@ -123,12 +123,12 @@ metafile = true
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
-hash = "a20cd476046082d79da784f0376ec35c3aa9fccccc63317fe2afe7c6027f695e"
+hash = "07a956091801ebdac351c7edf92616ca813edc3153490d112df3c886ef784f74"
 metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "af7988ef7144ee19a527018b7eb096adb1633ff850dbbbcb0b4d16336287a136"
+hash = "6eadac55e7154f94a6057180c4a90fa9d0b784e9b3dc2d0fb6984f62230ff9e8"
 metafile = true
 
 [[files]]
